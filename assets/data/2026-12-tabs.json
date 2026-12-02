@@ -99,6 +99,17 @@
     "og:type": "article"
   },
   {
+    "hostname": "adrianroselli.com",
+    "url": "https://adrianroselli.com/2026/12/web-design-dev-advent-calendars-for-2026.html",
+    "title": "Web Design / Dev Advent Calendars for 2026 — Adrian Roselli",
+    "date": "2026-12-02T02:37:04.439+06:00",
+    "og:title": "Web Design / Dev Advent Calendars for 2026",
+    "og:image": "https://adrianroselli.com/wp-content/uploads/2026/11/2026-advent-300x300.jpg",
+    "og:description": "I got another coffee advent calendar. I look forward to failing to taste the things I’m supposed to taste for each day of the month. Otherwise, far more festive color scheme than last year’s all-black box. Web developers around the world have for years given a nod to Saturnalia solstice…",
+    "og:url": "https://adrianroselli.com/2026/12/web-design-dev-advent-calendars-for-2026.html",
+    "og:type": "article"
+  },
+  {
     "hostname": "blog.codepen.io",
     "url": "https://blog.codepen.io/2026/11/30/chris-corner-on-jpeg-xl/",
     "title": "Chris’ Corner: On JPEG XL – CodePen",
@@ -118,6 +129,17 @@
     "og:image": "http://blog.stackfindover.com/wp-content/uploads/2026/11/ChatGPT-Christmas-Photo-Prompts.webp",
     "og:description": "17 copy-paste ChatGPT Christmas photo prompts for boys, girls, couples and kids, with Images 2.6 tips and edits that keep your face the same.",
     "og:url": "https://blog.stackfindover.com/chatgpt-christmas-photo-prompts/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "blog.stackfindover.com",
+    "url": "https://blog.stackfindover.com/christmas-couple-photo-prompts/",
+    "title": "Christmas Couple Photo Prompts: 10 Copy-Paste AI Ideas",
+    "date": "2026-12-02T05:12:27.585+06:00",
+    "og:title": "Christmas Couple Photo Prompts: 10 Copy-Paste AI Ideas",
+    "og:image": "http://blog.stackfindover.com/wp-content/uploads/2026/12/christmas-couple-photo-prompts.webp",
+    "og:description": "10 copy-paste Christmas couple photo prompts for ChatGPT and Gemini, each with a visual hook and a face lock so you both still look like you.",
+    "og:url": "https://blog.stackfindover.com/christmas-couple-photo-prompts/",
     "og:type": "article"
   },
   {
@@ -341,6 +363,17 @@
     "og:type": ""
   },
   {
+    "hostname": "moz.com",
+    "url": "https://moz.com/blog/build-topic-cannibalization-checker",
+    "title": "How to Build a Topic Cannibalization Checker With Claude + Moz API [Free skill.md included] - Moz",
+    "date": "2026-12-02T02:37:04.495+06:00",
+    "og:title": "How to Build a Topic Cannibalization Checker With Claude + Moz API [Free skill.md included]",
+    "og:image": "https://moz.com/images/blog/Blog-OG-images/OG-image-How-to-Build-a-Keyword-Cannibalization-Checker-with-Claude-and-Moz-API-CM-3128.png?w=2400&h=1256&auto=compress%2Cformat&fit=crop&dm=1795439155&s=d493ab63f6e261578775392c5a900838",
+    "og:description": "Are your pages competing for traffic without showing up in keyword reports? Build a topic-cannibalization checker using Claude and the Moz API to identify hidden overlap.",
+    "og:url": "https://moz.com/blog/build-topic-cannibalization-checker",
+    "og:type": "article"
+  },
+  {
     "hostname": "onepagelove.com",
     "url": "https://onepagelove.com/pre-stealth",
     "title": "Pre-stealth — One Page Website Award",
@@ -349,6 +382,28 @@
     "og:image": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=628,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-pre-stealth-1796036906911-desktop.jpg",
     "og:description": "“Spot the founder”. Pre-stealth, coined by Specter, identifies potential founders by analyzing career data before they announce their startups publicly. Hand-coded: plain HTML, CSS position sticky, vanilla JS and canvas. No framework. Every scene sits in one illustrated world, from the morning street to the café at dusk.",
     "og:url": "https://onepagelove.com/pre-stealth",
+    "og:type": "website"
+  },
+  {
+    "hostname": "ux.stackexchange.com",
+    "url": "https://ux.stackexchange.com/questions/155806/i-made-a-difficult-decision-now-contemplating-whether-i-am-right-or-not",
+    "title": "mobile - I made a difficult decision, now contemplating whether I am right or not - User Experience Stack Exchange",
+    "date": "2026-12-02T02:37:04.542+06:00",
+    "og:title": "I made a difficult decision, now contemplating whether I am right or not",
+    "og:image": "https://ux.stackexchange.com/Content/Sites/ux/Img/apple-touch-icon@2.png?v=6891b06365c4",
+    "og:description": "I designed a mobile app. Its an assessment app to be used on a plant floor/work center by a person that is usually older than 45 years old.\nThe point is they have a set of question that they need to ",
+    "og:url": "https://ux.stackexchange.com/questions/155806/i-made-a-difficult-decision-now-contemplating-whether-i-am-right-or-not",
+    "og:type": "website"
+  },
+  {
+    "hostname": "ux.stackexchange.com",
+    "url": "https://ux.stackexchange.com/questions/155808/how-to-design-a-user-interface-for-a-state-machine",
+    "title": "forms - How to design a user interface for a state machine - User Experience Stack Exchange",
+    "date": "2026-12-02T02:37:04.523+06:00",
+    "og:title": "How to design a user interface for a state machine",
+    "og:image": "https://ux.stackexchange.com/Content/Sites/ux/Img/apple-touch-icon@2.png?v=6891b06365c4",
+    "og:description": "in my app incoming tasks can be categorized in different pipeline stages.\nThe stages are used-defined, so their number and use can differ from user to user.\nThere are also six events that could hap...",
+    "og:url": "https://ux.stackexchange.com/questions/155808/how-to-design-a-user-interface-for-a-state-machine",
     "og:type": "website"
   },
   {
@@ -371,6 +426,17 @@
     "og:image": "https://miro.medium.com/v2/resize:fit:1200/1*ZfQ_l95DBLXUIkwahk2YqA.png",
     "og:description": "Don’t build agents, build skills instead",
     "og:url": "https://uxplanet.org/anthropic-just-killed-ai-agents-becf2631dce8",
+    "og:type": "article"
+  },
+  {
+    "hostname": "webdesignerdepot.com",
+    "url": "https://webdesignerdepot.com/10-things-ai-killed-in-web-design/",
+    "title": "10 Things AI Killed in Web Design",
+    "date": "2026-12-02T02:37:04.505+06:00",
+    "og:title": "10 Things AI Killed in Web Design",
+    "og:image": "https://d3tamksjp7q04h.cloudfront.net/2026/10/21083720/343.png",
+    "og:description": "AI didn’t kill web design—it killed the hours lost to Lorem ipsum, stock-photo hunting, boilerplate code, and endless handoffs. Now that the busywork is gone, the real question is: can designers make something worth looking at?",
+    "og:url": "https://webdesignerdepot.com/10-things-ai-killed-in-web-design/",
     "og:type": "article"
   },
   {
@@ -661,6 +727,17 @@
   },
   {
     "hostname": "www.kirupa.com",
+    "url": "https://www.kirupa.com/html5/accessible_html_forms.htm",
+    "title": "Accessible HTML Forms: Labels, Input Types, and Validation",
+    "date": "2026-12-02T02:37:04.467+06:00",
+    "og:title": "Accessible HTML Forms: Labels, Input Types, and Validation",
+    "og:image": "https://www.kirupa.com/images/og/html5-accessible_html_forms.png",
+    "og:description": "Build accessible HTML forms: connect labels, group fields with fieldset, pick the right input types, and show validation errors screen readers announce.",
+    "og:url": "https://www.kirupa.com/html5/accessible_html_forms.htm",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.kirupa.com",
     "url": "https://www.kirupa.com/html5/container_queries.htm",
     "title": "CSS Container Queries: A Visual Guide | KIRUPA",
     "date": "2026-12-01T02:42:33.733+06:00",
@@ -779,6 +856,39 @@
     "og:description": "Make one page work on phones and big screens: the viewport meta tag, fluid layouts, media queries, mobile-first breakpoints, and prefers-* features, visually.",
     "og:url": "https://www.kirupa.com/html5/responsive_design_media_queries.htm",
     "og:type": "article"
+  },
+  {
+    "hostname": "www.kirupa.com",
+    "url": "https://www.kirupa.com/html5/responsive_images.htm",
+    "title": "Responsive Images: srcset, sizes, picture, and Lazy Loading",
+    "date": "2026-12-02T02:37:04.452+06:00",
+    "og:title": "Responsive Images: srcset, sizes, picture, and Lazy Loading",
+    "og:image": "https://www.kirupa.com/images/og/html5-responsive_images.png",
+    "og:description": "Learn responsive images: use srcset and sizes, art direct with picture, stop layout shift with width, height, and aspect-ratio, and lazy load the right images.",
+    "og:url": "https://www.kirupa.com/html5/responsive_images.htm",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.kirupa.com",
+    "url": "https://www.kirupa.com/html5/semantic_html.htm",
+    "title": "Semantic HTML: Landmarks, Headings, and the Right Element",
+    "date": "2026-12-02T02:37:04.484+06:00",
+    "og:title": "Semantic HTML: Landmarks, Headings, and the Right Element",
+    "og:image": "https://www.kirupa.com/images/og/html5-semantic_html.png",
+    "og:description": "Learn semantic HTML: use landmarks like header, nav, and main, build a clean heading outline, and pick button vs. link so every visitor can find their way.",
+    "og:url": "https://www.kirupa.com/html5/semantic_html.htm",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.labnol.org",
+    "url": "https://www.labnol.org/internet/google-slides-gif/30763",
+    "title": "How to Convert Google Slides into an Animated GIF",
+    "date": "2026-12-02T02:37:04.427+06:00",
+    "og:title": "How to Convert Google Slides into an Animated GIF",
+    "og:image": "https://www.labnol.org/og/internet/google-slides-gif/30763.png",
+    "og:description": "Turn any Google Slides presentation into a looping animated GIF. Customize dimensions, adjust slide timing, skip slides, and add fade transitions.",
+    "og:url": "https://www.labnol.org/internet/google-slides-gif/30763",
+    "og:type": "website"
   },
   {
     "hostname": "www.sitepoint.com",
