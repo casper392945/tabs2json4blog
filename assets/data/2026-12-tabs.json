@@ -110,6 +110,17 @@
     "og:type": "article"
   },
   {
+    "hostname": "allo.joshpuckett.me",
+    "url": "https://allo.joshpuckett.me/",
+    "title": "Allo, your friendly neighborhood font",
+    "date": "2026-12-03T08:21:04.715+06:00",
+    "og:title": "Allo, your friendly neighborhood font",
+    "og:image": "https://allo.joshpuckett.me/og.png",
+    "og:description": "Allo is a free, friendly open source font family with full variable weights, roundness axis, optical size, real obliques, icons, contextual and stylistic alternatives, and support for 70+ languages.",
+    "og:url": "https://allo.joshpuckett.me/",
+    "og:type": "website"
+  },
+  {
     "hostname": "blog.codepen.io",
     "url": "https://blog.codepen.io/2026/11/30/chris-corner-on-jpeg-xl/",
     "title": "Chris’ Corner: On JPEG XL – CodePen",
@@ -151,6 +162,17 @@
     "og:image": "http://blog.stackfindover.com/wp-content/uploads/2026/11/Christmas-Gemini-Photo-Prompts.webp",
     "og:description": "12 copy-paste Christmas photo prompts for Gemini, built around what Nano Banana does best: two-photo merges, clean text and edits that keep your face.",
     "og:url": "https://blog.stackfindover.com/christmas-photo-prompts-for-gemini/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "blog.stackfindover.com",
+    "url": "https://blog.stackfindover.com/christmas-photo-prompts-for-kids/",
+    "title": "Christmas Photo Prompts for Kids: 10 Wholesome AI Ideas",
+    "date": "2026-12-03T08:21:04.745+06:00",
+    "og:title": "Christmas Photo Prompts for Kids: 10 Wholesome AI Ideas",
+    "og:image": "http://blog.stackfindover.com/wp-content/uploads/2026/12/Christmas-Prompts-for-Kids.webp",
+    "og:description": "10 copy-paste Christmas photo prompts for kids and babies, using your own child's photo, with safety tips and a face lock for ChatGPT and Gemini.",
+    "og:url": "https://blog.stackfindover.com/christmas-photo-prompts-for-kids/",
     "og:type": "article"
   },
   {
@@ -206,6 +228,17 @@
     "og:image": "https://csswizardry.com/img/css/masthead-small.jpg",
     "og:description": "Prebid 11.55 cuts repeated auction and configuration work, while Firefox prepares to stream request bodies without buffering them in full.",
     "og:url": "https://csswizardry.com/2026/12/web-perf-wednesday-020-prebid-cuts-repeated-auction-work/",
+    "og:type": "website"
+  },
+  {
+    "hostname": "davidtemkin.github.io",
+    "url": "https://davidtemkin.github.io/declarelang/",
+    "title": "Declare — a UI language for you and your AI",
+    "date": "2026-12-03T08:21:04.732+06:00",
+    "og:title": "Declare — a UI language for you and your AI",
+    "og:image": "https://davidtemkin.github.io/declarelang/assets/og-card.png?v=2",
+    "og:description": "Declare is a domain-specific language for user interfaces — built to take that custom, fluid UX you have in mind past the prototype stage, into a real app, in verifiable code that stays true to your design.",
+    "og:url": "https://davidtemkin.github.io/declarelang/",
     "og:type": "website"
   },
   {
@@ -320,12 +353,34 @@
   },
   {
     "hostname": "hackernoon.com",
+    "url": "https://hackernoon.com/beyond-z-index-how-css-anchor-positioning-fixes-clipped-menus",
+    "title": "Beyond Z-Index: How CSS Anchor Positioning Fixes Clipped Menus | HackerNoon",
+    "date": "2026-12-03T06:04:56.588+06:00",
+    "og:title": "Beyond Z-Index: How CSS Anchor Positioning Fixes Clipped Menus | HackerNoon",
+    "og:image": "https://hackernoon.imgix.net/images/2jqChkrv03exBUgkLrDzIbfM99q2-ao022cz.jpeg",
+    "og:description": "Learn why z-index cannot fix clipped dropdown menus and how the browser's top layer offers a better solution.",
+    "og:url": "",
+    "og:type": ""
+  },
+  {
+    "hostname": "hackernoon.com",
     "url": "https://hackernoon.com/crop-an-id-photo-to-official-millimeters-in-the-browser?source=rss",
     "title": "Crop an ID Photo to Official Millimeters in the Browser | HackerNoon",
     "date": "2026-12-01T02:35:50.309+06:00",
     "og:title": "Crop an ID Photo to Official Millimeters in the Browser | HackerNoon",
     "og:image": "https://hackernoon.imgix.net/images/soIm6AnoxEaNxm5x325lxUNusiE3-hb82bro.png",
     "og:description": "Convert millimeters or inches to pixels at a stated DPI and export an exact-size JPEG in the browser with Canvas.",
+    "og:url": "",
+    "og:type": ""
+  },
+  {
+    "hostname": "hackernoon.com",
+    "url": "https://hackernoon.com/from-munsell-to-oklch-a-visual-history-of-colour-spaces",
+    "title": "From Munsell to OKLCH: A Visual History of Colour Spaces | HackerNoon",
+    "date": "2026-12-03T08:21:04.641+06:00",
+    "og:title": "From Munsell to OKLCH: A Visual History of Colour Spaces | HackerNoon",
+    "og:image": "https://hackernoon.imgix.net/images/2jqChkrv03exBUgkLrDzIbfM99q2-2r022p8.jpeg",
+    "og:description": "Discover how decades of research into human colour perception shaped modern CSS colour spaces, including Oklab and OKLCH.",
     "og:url": "",
     "og:type": ""
   },
@@ -339,6 +394,17 @@
     "og:description": "The goal is not to centralize every piece of state. It is to make state predictable, understandable, and easy to maintain as the application grows.",
     "og:url": "",
     "og:type": ""
+  },
+  {
+    "hostname": "infinitegarden.com",
+    "url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+    "title": "Soil, seeds and weather. | Infinite Garden",
+    "date": "2026-12-03T08:21:04.665+06:00",
+    "og:title": "Soil, seeds and weather.",
+    "og:image": "https://cdn.sanity.io/images/niy12f0a/production/f99c756154e0241c0526ce48052414e391fcc8eb-2400x960.png?rect=286,0,1829,960&w=1200&h=630&fm=jpg&q=90",
+    "og:description": "Adding scoped memory, learned priors, and reflexive sensing to your agent platform. A response to John Suh’s “Agent platform of 2027.”",
+    "og:url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+    "og:type": "article"
   },
   {
     "hostname": "land-book.com",
@@ -430,6 +496,39 @@
   },
   {
     "hostname": "land-book.com",
+    "url": "https://land-book.com/websites/103974-branding-agency-in-london-and-los-angeles-how-how",
+    "title": "Branding Agency in London & Los Angeles | HOW+HOW on Landbook - get inspired by landing design and more",
+    "date": "2026-12-03T09:10:28.045+06:00",
+    "og:title": "Branding Agency in London & Los Angeles | HOW+HOW on Landbook - get inspired by landing design and more",
+    "og:image": "https://cdn.land-book.com/website/103974/103974-branding-agency-in-london-and-los-angeles-how-how-1796288803-og-image.webp",
+    "og:description": "Branding Agency in London & Los Angeles | HOW+HOW on Landbook - get inspired by landing design and more",
+    "og:url": "https://land-book.com/websites/103974-branding-agency-in-london-and-los-angeles-how-how",
+    "og:type": "website"
+  },
+  {
+    "hostname": "land-book.com",
+    "url": "https://land-book.com/websites/103979-optimism-the-most-used-blockchain-infrastructure",
+    "title": "Optimism: The most used blockchain infrastructure. on Landbook - get inspired by landing design and more",
+    "date": "2026-12-03T09:10:28.033+06:00",
+    "og:title": "Optimism: The most used blockchain infrastructure. on Landbook - get inspired by landing design and more",
+    "og:image": "https://cdn.land-book.com/website/103979/103979-optimism-the-most-used-blockchain-infrastructure-1796288879-og-image.webp",
+    "og:description": "Optimism: The most used blockchain infrastructure. on Landbook - get inspired by landing design and more",
+    "og:url": "https://land-book.com/websites/103979-optimism-the-most-used-blockchain-infrastructure",
+    "og:type": "website"
+  },
+  {
+    "hostname": "land-book.com",
+    "url": "https://land-book.com/websites/103984-verifying-your-connection",
+    "title": "GOB Earth on Landbook - get inspired by ecommerce design and more",
+    "date": "2026-12-03T06:04:56.599+06:00",
+    "og:title": "GOB Earth on Landbook - get inspired by ecommerce design and more",
+    "og:image": "https://cdn.land-book.com/website/103984/103984-gob-earth-1796204961-og-image.webp",
+    "og:description": "GOB Earth on Landbook - get inspired by ecommerce design and more",
+    "og:url": "https://land-book.com/websites/103984-verifying-your-connection",
+    "og:type": "website"
+  },
+  {
+    "hostname": "land-book.com",
     "url": "https://land-book.com/websites/103987-vitaboost-health-and-nutrition-e-commerce",
     "title": "Vitaboost - Health and Nutrition E-commerce - Framer Website Template | Landbook",
     "date": "2026-12-02T09:38:46.566+06:00",
@@ -438,6 +537,39 @@
     "og:description": "Vitaboost - Health and Nutrition E-commerce is a Framer website template, $79. Design by Peterdraw. Live preview, pricing and details on Landbook.",
     "og:url": "https://land-book.com/websites/103987-vitaboost-health-and-nutrition-e-commerce",
     "og:type": "website"
+  },
+  {
+    "hostname": "land-book.com",
+    "url": "https://land-book.com/websites/104048-pico-sound-you-love-intelligence-you-choose",
+    "title": "PICO — Sound you love. Intelligence you choose. on Landbook - get inspired by landing design and more",
+    "date": "2026-12-03T09:39:36.379+06:00",
+    "og:title": "PICO — Sound you love. Intelligence you choose. on Landbook - get inspired by landing design and more",
+    "og:image": "https://cdn.land-book.com/website/104048/104048-pico-sound-you-love-intelligence-you-choose-1796289218-og-image.webp",
+    "og:description": "PICO — Sound you love. Intelligence you choose. on Landbook - get inspired by landing design and more",
+    "og:url": "https://land-book.com/websites/104048-pico-sound-you-love-intelligence-you-choose",
+    "og:type": "website"
+  },
+  {
+    "hostname": "land-book.com",
+    "url": "https://land-book.com/websites/96033-thayon-frontier-ai-search",
+    "title": "Thayon | Frontier AI Search on Landbook - get inspired by landing design and more",
+    "date": "2026-12-03T09:10:28.052+06:00",
+    "og:title": "Thayon | Frontier AI Search on Landbook - get inspired by landing design and more",
+    "og:image": "https://cdn.land-book.com/website/96033/96033-thayon-frontier-ai-search-1796288541-og-image.webp",
+    "og:description": "Thayon | Frontier AI Search on Landbook - get inspired by landing design and more",
+    "og:url": "https://land-book.com/websites/96033-thayon-frontier-ai-search",
+    "og:type": "website"
+  },
+  {
+    "hostname": "medium.com",
+    "url": "https://medium.com/@liwebdesign/website-redesign-mistakes-long-island-companies-should-avoid-d4b943571cbb",
+    "title": "Website Redesign Mistakes Long Island Companies Should Avoid | by Long Island Web Design | Dec, 2026 | Medium",
+    "date": "2026-12-03T10:06:36.657+06:00",
+    "og:title": "Website Redesign Mistakes Long Island Companies Should Avoid",
+    "og:image": "https://miro.medium.com/v2/resize:fit:1024/0*y4QR42Zz9oXo8GPX.jpg",
+    "og:description": "Website Redesign Mistakes Long Island Companies Should Avoid Website Redesign Mistakes Long Island Companies Make A website redesign should do more than make a site look newer. For Long Island …",
+    "og:url": "https://medium.com/@liwebdesign/website-redesign-mistakes-long-island-companies-should-avoid-d4b943571cbb",
+    "og:type": "article"
   },
   {
     "hostname": "medium.com",
@@ -482,6 +614,17 @@
     "og:description": "Are your pages competing for traffic without showing up in keyword reports? Build a topic-cannibalization checker using Claude and the Moz API to identify hidden overlap.",
     "og:url": "https://moz.com/blog/build-topic-cannibalization-checker",
     "og:type": "article"
+  },
+  {
+    "hostname": "olliewilliams.xyz",
+    "url": "https://olliewilliams.xyz/blog/style-in-body-now-valid/",
+    "title": "style in body is now valid HTML",
+    "date": "2026-12-03T08:49:37.867+06:00",
+    "og:title": "style in body is now valid HTML",
+    "og:image": "https://olliewilliams.xyz/style-in-body.png",
+    "og:description": "But only when you use scope...",
+    "og:url": "https://olliewilliams.xyz/blog/style-in-body-now-valid/",
+    "og:type": "website"
   },
   {
     "hostname": "onepagelove.com",
@@ -561,6 +704,17 @@
     "og:type": ""
   },
   {
+    "hostname": "www.audubon.org",
+    "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+    "title": "The Birds of GTA 6: A Field Guide to Vice City & Leonida’s Wildlife | Audubon",
+    "date": "2026-12-03T08:21:04.677+06:00",
+    "og:title": "I Tracked Down All 60 Birds in GTA 6: A Birder’s Guide to Vice City’s Wildlife",
+    "og:image": "https://media.audubon.org/2026-11/gta-still.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
+    "og:description": "From Roseate Spoonbills in the Grassrivers to gulls over Vice Beach, here's what it takes to find Leonida’s birds, how the spotting mechanics work, and what Rockstar’s artists got right.",
+    "og:url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+    "og:type": "article"
+  },
+  {
     "hostname": "www.awwwards.com",
     "url": "https://www.awwwards.com/sites/casa-momo",
     "title": "Casa Momo - Awwwards SOTD",
@@ -580,6 +734,17 @@
     "og:image": "https://assets.awwwards.com/awards/submissions/2026/10/6ac8e952835ae914692007.png",
     "og:description": "Official website for Daddy Yankee, built to launch his next chapter. A bold experience honoring his story and legacy ahead of his new album, La Postal,...",
     "og:url": "https://www.awwwards.com/sites/daddy-yankee",
+    "og:type": "website"
+  },
+  {
+    "hostname": "www.awwwards.com",
+    "url": "https://www.awwwards.com/sites/kiss-branding",
+    "title": "Kiss Branding - Awwwards SOTD",
+    "date": "2026-12-03T09:10:28.063+06:00",
+    "og:title": "Kiss Branding - Awwwards SOTD",
+    "og:image": "https://assets.awwwards.com/awards/submissions/2026/10/6acd1ae972498004770554.jpg",
+    "og:description": "Brand strategy and identity for founder-led and investor-backed businesses at the moments that matter.",
+    "og:url": "https://www.awwwards.com/sites/kiss-branding",
     "og:type": "website"
   },
   {
@@ -694,6 +859,17 @@
   },
   {
     "hostname": "www.creativebloq.com",
+    "url": "https://www.creativebloq.com/news/creative-jobs-are-changing-faster-than-students-can-prepare-for-them-a-new-report-finds",
+    "title": "Creative jobs are changing faster than students can prepare for them, a new report finds | Creative Bloq",
+    "date": "2026-12-03T08:21:04.64+06:00",
+    "og:title": "Creative jobs are changing faster than students can prepare for them, a new report finds",
+    "og:image": "https://cdn.mos.cms.futurecdn.net/8w9Pje4rApQi69JC6Jj3YF-1920-80.jpg",
+    "og:description": "D&AD’s report says young creatives need new ways to prepare for work as AI changes jobs faster than ever.",
+    "og:url": "https://www.creativebloq.com/news/creative-jobs-are-changing-faster-than-students-can-prepare-for-them-a-new-report-finds",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.creativebloq.com",
     "url": "https://www.creativebloq.com/news/from-encanto-to-hexed-the-disney-curse-demands-an-existential-rethink",
     "title": "From Encanto to Hexed, why are Disney's original animations flopping? | Creative Bloq",
     "date": "2026-12-02T08:41:34.688+06:00",
@@ -760,6 +936,17 @@
   },
   {
     "hostname": "www.creativebloq.com",
+    "url": "https://www.creativebloq.com/news/royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign",
+    "title": "Royal Mail pays homage to 70s logo in cheeky festive campaign | Creative Bloq",
+    "date": "2026-12-03T09:58:03.212+06:00",
+    "og:title": "Royal Mail pays homage to 70s logo in cheeky festive campaign",
+    "og:image": "https://cdn.mos.cms.futurecdn.net/9NVGP85S29x5NU2LZvFvta-1920-80.jpg",
+    "og:description": "Uncommon Creative Studio delivers a playful take on the 500-year-old brand.",
+    "og:url": "https://www.creativebloq.com/news/royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.creativebloq.com",
     "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
     "title": "'Slopaganda': Oxford's word of the year puts a name on 2026's shocking AI advertising trend | Creative Bloq",
     "date": "2026-12-02T08:41:34.719+06:00",
@@ -804,6 +991,17 @@
   },
   {
     "hostname": "www.creativebloq.com",
+    "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+    "title": "This free anti-AI font was designed to fool the bots | Creative Bloq",
+    "date": "2026-12-03T08:49:37.865+06:00",
+    "og:title": "This free anti-AI font was designed to fool the bots",
+    "og:image": "https://cdn.mos.cms.futurecdn.net/ikfd2i9MwTjvukaFcGLGh9-1920-80.jpg",
+    "og:description": "Sans AI looks like Courier but becomes nonsense when it’s scraped.",
+    "og:url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.creativebloq.com",
     "url": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
     "title": "What is Hyperbaroque, the ‘AI slop’ trend that might actually be art? | Creative Bloq",
     "date": "2026-12-01T02:35:19.013+06:00",
@@ -833,6 +1031,28 @@
     "og:image": "https://www.cssscript.com/wp-content/uploads/2026/11/webgpu-network-graph-visualization.jpg",
     "og:description": "An open-source JavaScript library for interactive network graphs with WebGPU rendering, CPU and GPU force layouts, and node selection.",
     "og:url": "https://www.cssscript.com/webgpu-network-graph-visualization/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.csswinner.com",
+    "url": "https://www.csswinner.com/details/nova-pharmaceuticals/19605",
+    "title": "Nova Pharmaceuticals - CSS Winner",
+    "date": "2026-12-03T10:06:36.644+06:00",
+    "og:title": "",
+    "og:image": "",
+    "og:description": "",
+    "og:url": "",
+    "og:type": ""
+  },
+  {
+    "hostname": "www.gabrielvaldivia.com",
+    "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
+    "title": "The discipline of deletion — Gabriel Valdivia",
+    "date": "2026-12-03T08:21:04.697+06:00",
+    "og:title": "The discipline of deletion — Gabriel Valdivia",
+    "og:image": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion/og?v=2026-12-01T14%3A24%3A04.038Z&design=centered-name-v2",
+    "og:description": "A few weeks ago, I attended a design critique where a few experienced designers reviewed the work of five finalist teams in a student competition. Each team…",
+    "og:url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
     "og:type": "article"
   },
   {
@@ -866,6 +1086,39 @@
     "og:image": "https://assets.hongkiat.com/uploads/claude-meetings-google-meet/claude-meet-tile.jpg",
     "og:description": "The notes are still your job after the call ends, unless Claude joins as its own participant and writes them while you talk.",
     "og:url": "https://www.hongkiat.com/blog/?p=74473",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.hongkiat.com",
+    "url": "https://www.hongkiat.com/blog/klad-1-mac-drawing/",
+    "title": "Klad 1.0 Lets You Correct the Stroke, Not the Whole Picture - Hongkiat",
+    "date": "2026-12-03T08:21:04.764+06:00",
+    "og:title": "Klad 1.0 Lets You Correct the Stroke, Not the Whole Picture",
+    "og:image": "https://assets.hongkiat.com/uploads/klad-1-mac-drawing/klad-canvas.jpg",
+    "og:description": "You ask an image model to change one thing and it also gives the character a hat, so you want to fix that stroke and leave the rest.",
+    "og:url": "https://www.hongkiat.com/blog/klad-1-mac-drawing/",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.hongkiat.com",
+    "url": "https://www.hongkiat.com/blog/safari-adaptive-dark-mode/",
+    "title": "How to Stop Safari's Adaptive Dark Mode From Recoloring Your Site - Hongkiat",
+    "date": "2026-12-03T08:21:04.781+06:00",
+    "og:title": "How to Stop Safari's Adaptive Dark Mode From Recoloring Your Site",
+    "og:image": "https://assets.hongkiat.com/uploads/safari-adaptive-dark-mode/safari-adaptive-dark.jpg",
+    "og:description": "You shipped a light site, and Safari may already be inventing a dark version your readers see and you never wrote.",
+    "og:url": "https://www.hongkiat.com/blog/?p=74483",
+    "og:type": "article"
+  },
+  {
+    "hostname": "www.hongkiat.com",
+    "url": "https://www.hongkiat.com/blog/shotbase-mask-recording/",
+    "title": "How to Mask Faces and API Keys in a Shotbase Recording - Hongkiat",
+    "date": "2026-12-03T08:21:04.799+06:00",
+    "og:title": "How to Mask Faces and API Keys in a Shotbase Recording",
+    "og:image": "https://assets.hongkiat.com/uploads/shotbase-mask-recording/shotbase-motion-masks.jpg",
+    "og:description": "You finish a recording and then spot an API key, or a face you did not mean to include, and you can mask both before you export.",
+    "og:url": "https://www.hongkiat.com/blog/shotbase-mask-recording/",
     "og:type": "article"
   },
   {
@@ -1112,6 +1365,17 @@
   },
   {
     "hostname": "www.sitepoint.com",
+    "url": "https://www.sitepoint.com/designing-apps-for-ai-glasses-6-checks-developers-should-make-before-shipping/",
+    "title": "Designing Apps for AI Glasses: 6 Checks Developers Should Make Before Shipping",
+    "date": "2026-12-03T08:34:53.136+06:00",
+    "og:title": "Designing Apps for AI Glasses: 6 Checks Developers Should Make Before Shipping",
+    "og:image": "https://uploads.sitepoint.com/wp-content/uploads/medium_Futuristic_Smart_Glasses_Interface_af81790864.png",
+    "og:description": "",
+    "og:url": "https://www.sitepoint.com/designing-apps-for-ai-glasses-6-checks-developers-should-make-before-shipping/",
+    "og:type": ""
+  },
+  {
+    "hostname": "www.sitepoint.com",
     "url": "https://www.sitepoint.com/how-ai-is-changing-e-commerce-product-photography-a-practical-image-processing-guide/",
     "title": "How AI Is Changing E-Commerce Product Photography: A Practical Image Processing Guide",
     "date": "2026-12-01T09:53:39.124+06:00",
@@ -1119,6 +1383,17 @@
     "og:image": "https://uploads.sitepoint.com/wp-content/uploads/medium_Screenshot_2026_11_25_230145_a5a61f29d0.png",
     "og:description": "",
     "og:url": "https://www.sitepoint.com/how-ai-is-changing-e-commerce-product-photography-a-practical-image-processing-guide/",
+    "og:type": ""
+  },
+  {
+    "hostname": "www.sitepoint.com",
+    "url": "https://www.sitepoint.com/how-long-does-it-take-to-build-an-app-timelines-by-app-type-and-stage/",
+    "title": "How Long Does It Take to Build an App? Timelines by App Type and Stage",
+    "date": "2026-12-03T08:34:53.121+06:00",
+    "og:title": "How Long Does It Take to Build an App? Timelines by App Type and Stage",
+    "og:image": "https://uploads.sitepoint.com/wp-content/uploads/medium_apptime_cover81_b048f65dc5.png",
+    "og:description": "",
+    "og:url": "https://www.sitepoint.com/how-long-does-it-take-to-build-an-app-timelines-by-app-type-and-stage/",
     "og:type": ""
   },
   {
@@ -1141,6 +1416,17 @@
     "og:image": "https://uploads.sitepoint.com/wp-content/uploads/medium_health_featured_14a103033f.png",
     "og:description": "",
     "og:url": "https://www.sitepoint.com/how-to-build-api-health-checks-that-don-t-lie/",
+    "og:type": ""
+  },
+  {
+    "hostname": "www.sitepoint.com",
+    "url": "https://www.sitepoint.com/how-to-clean-up-stock-photos-for-web-projects/",
+    "title": "How to Clean Up Stock Photos for Web Projects",
+    "date": "2026-12-03T08:34:53.128+06:00",
+    "og:title": "How to Clean Up Stock Photos for Web Projects",
+    "og:image": "https://uploads.sitepoint.com/wp-content/uploads/medium_jakub_zerdzicki_a_So_QQ_Ly_Pe1_U_unsplash_1_bba8ec66fe.jpg",
+    "og:description": "",
+    "og:url": "https://www.sitepoint.com/how-to-clean-up-stock-photos-for-web-projects/",
     "og:type": ""
   },
   {
